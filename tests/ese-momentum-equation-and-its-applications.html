@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<meta name="snv-test" content="ese-momentum-equation-and-its-applications 06272dee2e660780">
+<title>Momentum Equation and its Applications | ESE PYQ test | SNV Academy</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMath()"></script>
+<style>
+:root { --navy: #15265e; --gold: #c8901a; --green: #1f8a4c; --red: #c0392b; --grey: #5b6275; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #1b1f2a;
+        background: #f4f6fa; }
+header { background: var(--navy); color: #fff; padding: 18px 16px 14px; }
+header h1 { margin: 0; font-size: 21px; line-height: 1.3; }
+header p { margin: 6px 0 0; color: #d7dcea; font-size: 14px; }
+.brand b { color: #fff; } .brand span { color: var(--gold); font-weight: 600; }
+main { max-width: 760px; margin: 0 auto; padding: 12px; }
+.q { background: #fff; border-radius: 12px; padding: 14px; margin: 12px 0; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.qhead { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; color: var(--grey); }
+.tag { background: #fdf3dc; color: #7a5410; border: 1px solid #ecd39b; border-radius: 999px; padding: 1px 10px;
+        font-weight: 600; white-space: nowrap; }
+.text { margin: 8px 0 10px; }
+.fig { display: block; max-width: 100%; height: auto; margin: 6px auto 10px; border-radius: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; width: 100%; text-align: left; font: inherit;
+        background: #f7f8fb; border: 2px solid #dfe3ec; border-radius: 10px; padding: 10px 12px; margin: 6px 0;
+        color: inherit; cursor: pointer; }
+.opt .lab { color: #4b6cb7; font-weight: 600; min-width: 2em; }
+.opt:disabled { cursor: default; }
+.opt.right { border-color: var(--green); background: #e8f6ee; }
+.opt.wrong { border-color: var(--red); background: #fbeaea; }
+.res { display: none; margin-top: 8px; padding: 10px 12px; border-radius: 10px; background: #f3f5fa; }
+.res.show { display: block; }
+.res .verdict { font-weight: 700; }
+.res .verdict.ok { color: var(--green); } .res .verdict.no { color: var(--red); }
+.res .why { color: #333; margin: 4px 0; }
+.watch { display: inline-flex; align-items: center; gap: 8px; margin-top: 4px; color: var(--navy);
+          font-weight: 700; text-decoration: none; }
+.watch i { display: inline-block; width: 26px; height: 18px; background: #e00; border-radius: 5px;
+            position: relative; }
+.watch i:after { content: ""; position: absolute; left: 10px; top: 5px; border-left: 8px solid #fff;
+                  border-top: 4px solid transparent; border-bottom: 4px solid transparent; }
+#score { position: sticky; bottom: 0; background: var(--navy); color: #fff; text-align: center; padding: 12px;
+          font-weight: 700; }
+#final { display: none; background: #fff; border-radius: 12px; padding: 16px; margin: 12px 0; text-align: center;
+          border: 2px solid var(--gold); }
+#final.show { display: block; }
+footer { text-align: center; color: var(--grey); font-size: 13px; padding: 16px 12px 70px; }
+</style>
+</head>
+<body>
+<header>
+<h1>Momentum Equation and its Applications: test yourself</h1>
+<p>12 ESE previous year questions. Tap an option to see if you are right, the answer and its solution.</p>
+<p class="brand"><b>SNV</b> <span>Academy</span></p>
+</header>
+<main>
+<section class="q" id="q1" data-answer="0"><div class="qhead"><span>Question 1 of 12</span><span class="tag">ESE 2010</span></div><div class="text">Consider the following statements:<br>The moment of momentum equation in fluid dynamics can be used<br>1. to find the torque exerted on sprinklers by water<br>2. to determine the force in a flow passage, when stream changes direction/magnitude.<br>Which of these statements is/are correct?</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>1 only</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>2 only</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>Both 1 and 2</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>Neither 1 nor 2</span></button><div class="res"><div class="verdict"></div><div class="ans">Answer: (a) 1 only</div><div class="why">Torque on a sprinkler: moment of momentum · force on a bend: linear momentum</div><a class="watch" href="https://youtu.be/OZSARf7TXHs?t=16" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q2" data-answer="0"><div class="qhead"><span>Question 2 of 12</span><span class="tag">ESE 2009</span></div><div class="text">Consider the following:<br>1. Force on pipe bends and transitions<br>2. Jet propulsion<br>3. Flow velocities in open channel<br>4. Vortex flow<br>Which of the above admit employing the moment of momentum equation?</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>1 and 2 only</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>1,2 and 3</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>1 and 3 only</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>2,3 and 4</span></button><div class="res"><div class="verdict"></div><div class="ans">Answer: (a) 1 and 2 only</div><div class="why">Moment of momentum: torque from turning flow · not for open-channel velocity</div><a class="watch" href="https://youtu.be/OZSARf7TXHs?t=193" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q3" data-answer="1"><div class="qhead"><span>Question 3 of 12</span><span class="tag">ESE 2005</span></div><div class="text">Match List-I with List-II and select the correct answer using the codes given below the lists:<br>List -I<br>P. Equation of motion along a streamline<br>Q. Euler's equation<br>R. Pressure exerted by a free jet<br>S. Rotating lawn sprinkler<br>List-II<br>1. Principle of moment of momentum<br>2. Bernoulli's equation<br>3. Equation for conservation of momentum<br>4. Momentum equation</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>P-4, Q-1, R-2, S-3</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>P-2, Q-3, R-4, S-1</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>P-4, Q-3, R-2, S-1</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>P-2, Q-1, R-4, S-3</span></button><div class="res"><div class="verdict"></div><div class="ans">P-2, Q-3, R-4, S-1  $\Rightarrow$  option (b)</div><div class="why">Streamline: Bernoulli · fluid element: Euler<br>jet: momentum · sprinkler: moment of momentum</div><a class="watch" href="https://youtu.be/OZSARf7TXHs?t=377" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q4" data-answer="3"><div class="qhead"><span>Question 4 of 12</span><span class="tag">ESE 2003</span></div><div class="text">Match List I (Equation/Principle) with List II (Property) and select the correct answer using the codes given below the Lists:<br>List-I<br>P. Energy equation<br>Q. Continuity equation<br>R. Moment of momentum principle<br>S. Impulse-momentum principle<br>List-II<br>1. Force on a moving vane<br>2. Lawn sprinkler<br>3. Pressure at a point in a pipeline<br>4. Flow at two sections of a tapering pipe</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>P-4, Q-3, R-2, S-1</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>P-3, Q-4, R-1, S-2</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>P-4, Q-3, R-1, S-2</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>P-3, Q-4, R-2, S-1</span></button><div class="res"><div class="verdict"></div><div class="ans">P $\to$ 3,  Q $\to$ 4,  R $\to$ 2,  S $\to$ 1  $\Rightarrow$  option (d)</div><div class="why">energy: pressure at a point  ·  continuity: two sections  ·  moment of momentum: sprinkler  ·  impulse-momentum: vane</div><a class="watch" href="https://youtu.be/OZSARf7TXHs?t=580" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q5" data-answer="0"><div class="qhead"><span>Question 5 of 12</span><span class="tag">ESE 2011</span></div><div class="text">A fire hose has a nozzle attached to it, and the nozzle discharges a jet of water into the atmosphere at a velocity of 20 m/s this causes the joint of the nozzle with the hose to be in</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>Tension</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>A state of zero stress</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>Compression</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>Bending stress</span></button><div class="res"><div class="verdict"></div><div class="ans">Answer: (a) Tension</div><div class="why">A nozzle speeds up the stream: its joint is in tension</div><a class="watch" href="https://youtu.be/OZSARf7TXHs?t=836" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q6" data-answer="3"><div class="qhead"><span>Question 6 of 12</span><span class="tag">ESE 2001</span></div><div class="text">A 30 cm diameter, 90° elbow has one limb vertical. Average velocity of flow of water through the elbow is 5 m/s and the pressure intensity is 4 kPa. The vertical component of force to keep the elbow in position will be</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>0.28 kN</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>1.49 kN</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>1.77 kN</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>2.05 kN</span></button><div class="res"><div class="verdict"></div><div class="ans">Answer:  $F_y = 2.05$ kN  =  option (d)</div><div class="why">Area:  $A = \frac{\pi}{4}D^2 = \frac{\pi}{4}\times 0.3^2 = 0.07069$ m²</div><a class="watch" href="https://youtu.be/OZSARf7TXHs?t=1072" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q7" data-answer="1"><div class="qhead"><span>Question 7 of 12</span><span class="tag">ESE 2014</span></div><div class="text">A two-dimensional water jet strikes a fixed two-dimensional plate at 30° to the normal to the plate. This causes the jet to split into two streams in which the ratio of larger discharge to smaller discharge is</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>14. 0</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>3.0</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>2.0</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>1.0</span></button><div class="res"><div class="verdict"></div><div class="ans">Answer:  ratio = 3  =  option (b)</div><div class="why">Momentum along the plate: before = after  (to the right is positive)</div><a class="watch" href="https://youtu.be/OZSARf7TXHs?t=1264" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q8" data-answer="2"><div class="qhead"><span>Question 8 of 12</span><span class="tag">ESE 2013</span></div><div class="text">A jet of oil of relative density 0.8 and of area 0.02 m² issues at 10 m/s. If it strikes normally on a stationary plate, the force exerted on the plate is</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>1906 N</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>15606 N</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>1600 N</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>19581 N</span></button><div class="res"><div class="verdict"></div><div class="ans">Answer:  $F = 1600$ N  =  option (c)</div><div class="why">Relative density 0.8 means  $\rho = 0.8 \times 1000 = 800$ kg/m³</div><a class="watch" href="https://youtu.be/OZSARf7TXHs?t=1442" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q9" data-answer="2"><div class="qhead"><span>Question 9 of 12</span><span class="tag">ESE 2021</span></div><div class="text">A 7.5 cm diameter jet of water strikes a curved plate at its centre with a velocity of 20 m/s. The curved plate is moving with a velocity of 8 m/s in the direction of the jet. The jet is deflected through an angle of 165°. By assuming the plate as smooth, what is the angle made by the relative velocity at the outlet of the plate?</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>45°</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>30°</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>15°</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>0°</span></button><div class="res"><div class="verdict"></div><div class="ans">Answer:  15°  =  option (c)</div><div class="why">Inlet relative velocity:  $V_r = V - u$</div><a class="watch" href="https://youtu.be/OZSARf7TXHs?t=1603" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q10" data-answer="0"><div class="qhead"><span>Question 10 of 12</span><span class="tag">ESE 2012</span></div><div class="text">Consider the following assumption made in the analysis of a jet impinging normally on a moving plate to introduce the principle of momentum:<br>1. Friction between jet and plate is neglected.<br>2. Flow is steady<br>3. Impinging momentum of jet is unchanged.<br>4. Plate moves at a constant velocity.<br>Which of these statements are relevant?</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>1, 2 &amp; 4 only</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>1, 2 &amp; 3 only</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>2, 3 and 4 only</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>1, 2, 3 &amp; 4</span></button><div class="res"><div class="verdict"></div><div class="ans">Answer: (a) 1, 2 &amp; 4 only</div><div class="why">Moving plate: steady, smooth, constant plate speed · the jet loses momentum</div><a class="watch" href="https://youtu.be/OZSARf7TXHs?t=1796" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q11" data-answer="2"><div class="qhead"><span>Question 11 of 12</span><span class="tag">ESE 1995</span></div><div class="text">If the discharge is Q in a pipe fitted with an end cap nozzle discharging a jet of water with velocity V and hitting normally a plate which is moving with a velocity V/2 towards the nozzle, then the jet would hit the plate with a discharge of</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>0.5 Q</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>Q</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>1.5 Q</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>2Q</span></button><div class="res"><div class="verdict"></div><div class="ans">Answer:  $1.5\,Q$  =  option (c)</div><div class="why">Nozzle discharge:  $Q = a\,V$   so   $a = Q/V$</div><a class="watch" href="https://youtu.be/OZSARf7TXHs?t=2035" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q12" data-answer="1"><div class="qhead"><span>Question 12 of 12</span><span class="tag">ESE 2018</span></div><div class="text">If the energy present in a jet of water of 20 cm diameter and having a velocity of 25 m/s could be extracted by a device with 90% efficiency, the power extracted would be nearly (taking $\frac{1}{2g}$ = 0.051 sec²/m)</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>180 kW</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>225 kW</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>260 kW</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>300 kW</span></button><div class="res"><div class="verdict"></div><div class="ans">Answer:  nearest 225 kW  =  option (b)</div><div class="why">Area of the jet:  $A = \frac{\pi}{4}D^2$</div><a class="watch" href="https://youtu.be/OZSARf7TXHs?t=2198" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<div id="final"></div>
+</main>
+<div id="score">Score: 0 / 0</div>
+<footer>No sign-in, no tracking, no ads. Every question is solved step by step in the SNV Academy video.</footer>
+<script>
+var total = 12, right = 0, done = 0;
+function renderMath() {
+  renderMathInElement(document.body, {delimiters: [{left: "$", right: "$", display: false}],
+                                       throwOnError: false});
+}
+function pick(btn) {
+  var q = btn.closest(".q"), ans = q.getAttribute("data-answer"), mine = btn.getAttribute("data-i");
+  var opts = q.querySelectorAll(".opt");
+  for (var k = 0; k < opts.length; k++) {
+    opts[k].disabled = true;
+    if (opts[k].getAttribute("data-i") === ans) opts[k].classList.add("right");
+  }
+  var ok = ans !== "" && mine === ans;
+  if (!ok) btn.classList.add("wrong");
+  var v = q.querySelector(".verdict");
+  v.textContent = ans === "" ? "None of the four options matches." : (ok ? "Right!" : "Not this one.");
+  v.className = "verdict " + (ok ? "ok" : "no");
+  q.querySelector(".res").classList.add("show");
+  if (ans !== "") { done += 1; if (ok) right += 1; }
+  document.getElementById("score").textContent = "Score: " + right + " / " + done;
+  if (done === total) {
+    var f = document.getElementById("final");
+    f.innerHTML = "<h2>You got " + right + " of " + total + " right</h2><p>Watch the solution of any question "
+      + "you missed, then try it again.</p>";
+    f.classList.add("show");
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<meta name="snv-test" content="ese-turbulent-flow 193e07621fbc2c26">
+<title>Turbulent Flow | ESE PYQ test | SNV Academy</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMath()"></script>
+<style>
+:root { --navy: #15265e; --gold: #c8901a; --green: #1f8a4c; --red: #c0392b; --grey: #5b6275; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #1b1f2a;
+        background: #f4f6fa; }
+header { background: var(--navy); color: #fff; padding: 18px 16px 14px; }
+header h1 { margin: 0; font-size: 21px; line-height: 1.3; }
+header p { margin: 6px 0 0; color: #d7dcea; font-size: 14px; }
+.brand b { color: #fff; } .brand span { color: var(--gold); font-weight: 600; }
+main { max-width: 760px; margin: 0 auto; padding: 12px; }
+.q { background: #fff; border-radius: 12px; padding: 14px; margin: 12px 0; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.qhead { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; color: var(--grey); }
+.tag { background: #fdf3dc; color: #7a5410; border: 1px solid #ecd39b; border-radius: 999px; padding: 1px 10px;
+        font-weight: 600; white-space: nowrap; }
+.text { margin: 8px 0 10px; }
+.fig { display: block; max-width: 100%; height: auto; margin: 6px auto 10px; border-radius: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; width: 100%; text-align: left; font: inherit;
+        background: #f7f8fb; border: 2px solid #dfe3ec; border-radius: 10px; padding: 10px 12px; margin: 6px 0;
+        color: inherit; cursor: pointer; }
+.opt .lab { color: #4b6cb7; font-weight: 600; min-width: 2em; }
+.opt:disabled { cursor: default; }
+.opt.right { border-color: var(--green); background: #e8f6ee; }
+.opt.wrong { border-color: var(--red); background: #fbeaea; }
+.res { display: none; margin-top: 8px; padding: 10px 12px; border-radius: 10px; background: #f3f5fa; }
+.res.show { display: block; }
+.res .verdict { font-weight: 700; }
+.res .verdict.ok { color: var(--green); } .res .verdict.no { color: var(--red); }
+.res .why { color: #333; margin: 4px 0; }
+.watch { display: inline-flex; align-items: center; gap: 8px; margin-top: 4px; color: var(--navy);
+          font-weight: 700; text-decoration: none; }
+.watch i { display: inline-block; width: 26px; height: 18px; background: #e00; border-radius: 5px;
+            position: relative; }
+.watch i:after { content: ""; position: absolute; left: 10px; top: 5px; border-left: 8px solid #fff;
+                  border-top: 4px solid transparent; border-bottom: 4px solid transparent; }
+#score { position: sticky; bottom: 0; background: var(--navy); color: #fff; text-align: center; padding: 12px;
+          font-weight: 700; }
+#final { display: none; background: #fff; border-radius: 12px; padding: 16px; margin: 12px 0; text-align: center;
+          border: 2px solid var(--gold); }
+#final.show { display: block; }
+footer { text-align: center; color: var(--grey); font-size: 13px; padding: 16px 12px 70px; }
+</style>
+</head>
+<body>
+<header>
+<h1>Turbulent Flow: test yourself</h1>
+<p>13 ESE previous year questions. Tap an option to see if you are right, the answer and its solution.</p>
+<p class="brand"><b>SNV</b> <span>Academy</span></p>
+</header>
+<main>
+<section class="q" id="q1" data-answer="2"><div class="qhead"><span>Question 1 of 13</span><span class="tag">ESE 2024</span></div><div class="text">When the average flow is steady, which one of the following causes significant fluctuations in velocity, temperature and pressure?</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>Streamlines in turbulent flow</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>Molecular diffusion in turbulent flow</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>Eddy motion in turbulent flow</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>Orderly flow in turbulent flow</span></button><div class="res"><div class="verdict"></div><div class="ans">Answer: (c) Eddy motion in turbulent flow</div><div class="why">Turbulence = steady average + eddy fluctuations</div><a class="watch" href="https://youtu.be/_CP2oX8KIWI?t=14" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q2" data-answer="1"><div class="qhead"><span>Question 2 of 13</span><span class="tag">ESE 2010</span></div><div class="text">Assertion (A): Reynolds number of a fluid flow is indicate of the relative dominance of the effects of momentum transfer between adjacent layers of the flow over the viscous stresses.<br>Reason (R): For flow at high Reynolds numbers, the velocity profile is logarithmic.</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>Both A and R are true and R is the correct explanation of A</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>Both A and R are true but R is not a correct explanation of A</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>A is true but R is false</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>A is false but R is true</span></button><div class="res"><div class="verdict"></div><div class="ans">Answer: (b) both true, R does not explain A</div><div class="why">$Re$ = inertia / viscous force; the log law is a result, not the reason</div><a class="watch" href="https://youtu.be/_CP2oX8KIWI?t=203" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q3" data-answer="1"><div class="qhead"><span>Question 3 of 13</span><span class="tag">ESE 1995</span></div><div class="text">Which of following conditions would entail a greater energy dissipation in turbulent flow?<br>1. Smaller eddy size<br>2. Lower viscosity<br>3. Large intensity of turbulence<br>Select the correct answer using the codes given below :<br>Codes :</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>1,2 and 3</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>1 and 3</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>2 and 3</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>1 and 2</span></button><div class="res"><div class="verdict"></div><div class="ans">Answer: (b) 1 and 3</div><div class="why">$\epsilon \approx u'^3/l$: more intensity, smaller eddies, more dissipation</div><a class="watch" href="https://youtu.be/_CP2oX8KIWI?t=381" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q4" data-answer="3"><div class="qhead"><span>Question 4 of 13</span><span class="tag">ESE 2011</span></div><div class="text">Match List-I with List- II and select the correct answer using the codes given below the lists:<br>List-I<br>A. Uniform flow<br>B. Laminar flow<br>C. Turbulent flow<br>D. Irrotational flow<br>List-II<br>1. Flow through a water supply pipe<br>2. Flow through a straight tube of uniform diameter and uniform roughness<br>3. Flow above the drain hole of a wash basin<br>4. Flow of blood in veins and arteries</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>A-3, B-1, C-4, D-2</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>A-2, B-1, C-4, D-3</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>A-3, B-4, C-1, D-2</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>A-2, B-4, C-1, D-3</span></button><div class="res"><div class="verdict"></div><div class="ans">A-2, B-4, C-1, D-3  $\Rightarrow$  option (d)</div><div class="why">Uniform: same section · laminar: blood ·<br>turbulent: water mains · irrotational: free vortex</div><a class="watch" href="https://youtu.be/_CP2oX8KIWI?t=591" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q5" data-answer=""><div class="qhead"><span>Question 5 of 13</span><span class="tag">ESE 1997</span></div><div class="text">Given that, as flows takes place between two parallel static plates, the velocity midway between the plates is 2 m/s, the Reynolds number is 1200 and the distance between the plates is 10 cm which of the following statements are true?<br>1. The velocity of the boundary is 1 m/s<br>2. The rate of flow is 0.1 m³/s/meter width.<br>3. The flow is turbulent.<br>4. The energy correction factor is 2.0.<br>Select the correct answer using the codes given below:</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>2 and 3</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>2 and 4</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>1 and 3</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>1,2,3 and 4</span></button><div class="res"><div class="verdict"></div><div class="ans">No option matches: 1, 2 and 4 are false</div><div class="why">Plates: $u = 0$ at the walls, $U = \frac{2}{3}U_{max}$, $\alpha = 1.54$ · by hand about 30 s</div><a class="watch" href="https://youtu.be/_CP2oX8KIWI?t=771" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q6" data-answer="2"><div class="qhead"><span>Question 6 of 13</span><span class="tag">ESE 1995</span></div><div class="text">Shear velocity is</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>A non-dimensional quantity</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>The velocity of fluid at the edge laminar sublayer</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>A fictitious quantity</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>The velocity of fluid at the edge of roughness element.</span></button><div class="res"><div class="verdict"></div><div class="ans">Answer: (c) A fictitious quantity</div><div class="why">$u_* = \sqrt{\frac{\tau_0}{\rho}}$ is a fictitious velocity; the sublayer edge is 11.6 $u_*$</div><a class="watch" href="https://youtu.be/_CP2oX8KIWI?t=1039" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q7" data-answer="3"><div class="qhead"><span>Question 7 of 13</span><span class="tag">ESE 2015</span></div><div class="text">In turbulent flows through rough pipes the ratio of the maximum velocity to the mean velocity is</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>2</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>$\frac{4}{3}$</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>1.1</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>Dependent on the friction factor</span></button><div class="res"><div class="verdict"></div><div class="ans">Answer: (d) Dependent on the friction factor</div><div class="why">$\frac{U_{max}}{U} = 1 + 1.326\sqrt{f}$ depends on $f$</div><a class="watch" href="https://youtu.be/_CP2oX8KIWI?t=1311" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q8" data-answer="2"><div class="qhead"><span>Question 8 of 13</span><span class="tag">ESE 2012</span></div><div class="text">The maximum velocity U_m, the mean velocity U and shear velocity u* in the case of turbulent flow through circular pipes are related as<br>$\frac{U_m - U}{u^*}$ =</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>2.5 for rough boundary flow only</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>5.75 for smooth boundary flow only</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>3.75 for both smooth and rough boundary flows</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>5.75 for both smooth and rough boundary flows.</span></button><div class="res"><div class="verdict"></div><div class="ans">Answer: (c) 3.75 for both smooth and rough boundary flows</div><div class="why">$\frac{U_m - U}{u_*} = 3.75$, smooth or rough</div><a class="watch" href="https://youtu.be/_CP2oX8KIWI?t=1559" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q9" data-answer="1"><div class="qhead"><span>Question 9 of 13</span><span class="tag">ESE 2016</span></div><div class="text">Consider the following statements:<br>1. In flow through hydro-dynamically smooth pipes, the friction factor f is always a constant.<br>2. In flow through hydro-dynamically smooth pipes, the friction factor f is always a function of the flow Reynolds number.<br>3. In a fully developed rough turbulent pipe flow, the friction factor f is a function of relative roughness only.<br>4. In a fully developed rough turbulent pipe flow, the friction factor f is a function of the flow Reynolds number and relative roughness.<br>Which of the above statements are correct?</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>1 and 3</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>2 and 3</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>2 and 4</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>1 and 4</span></button><div class="res"><div class="verdict"></div><div class="ans">Answer: (b) 2 and 3</div><div class="why">Smooth: $f(Re)$ · fully rough: $f(k/D)$</div><a class="watch" href="https://youtu.be/_CP2oX8KIWI?t=1842" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q10" data-answer="3"><div class="qhead"><span>Question 10 of 13</span><span class="tag">ESE 2016</span></div><div class="text">In the design of pipeline the usual practice is to assume that due to aging of pipelines:<br>1. The effective roughness increases linearly with time.<br>2. The friction factor increases linearly with time.<br>3. The flow through the pipe becomes linearly lesser with time.<br>Which of the above statements is/are correct?</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>1, 2 and 3</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>3 only</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>2 only</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>1 only</span></button><div class="res"><div class="verdict"></div><div class="ans">Answer: (d) 1 only</div><div class="why">$k$ grows linearly with time; $f$ and $Q$ do not</div><a class="watch" href="https://youtu.be/_CP2oX8KIWI?t=2145" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q11" data-answer="3"><div class="qhead"><span>Question 11 of 13</span><span class="tag">ESE 2008</span></div><div class="text">Consider the following statements:<br>Due to aging of pipes in a pipe network<br>1. The roughness increases linearly with time.<br>2. The pipes get rusted and bent.<br>3. The pipes become smoother with time.<br>Which of the statements given above is/are correct?</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>1 and 3</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>2 and 3</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>3 only</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>1 only</span></button><div class="res"><div class="verdict"></div><div class="ans">Answer: (d) 1 only</div><div class="why">ageing makes pipes rougher, linearly in time; the pipe does not bend</div><a class="watch" href="https://youtu.be/_CP2oX8KIWI?t=2359" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q12" data-answer="3"><div class="qhead"><span>Question 12 of 13</span><span class="tag">ESE 1996</span></div><div class="text">With increasing ageing of pipes, the proportion between the maximum velocity and mean velocity</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>initially decreases and then increases</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>initially increases and then decreases</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>decreases</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>increases</span></button><div class="res"><div class="verdict"></div><div class="ans">Answer: (d) increases</div><div class="why">ageing: $k$ up, $f$ up, $U_{max}/U$ up</div><a class="watch" href="https://youtu.be/_CP2oX8KIWI?t=2516" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q13" data-answer="3"><div class="qhead"><span>Question 13 of 13</span><span class="tag">ESE 1992</span></div><div class="text">Ageing of a pipe implies</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>Pipe becoming smoother with time</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>Relative roughness decreasing with time</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>Increase in absolute roughness periodically with time</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>Increase in absolute roughness linearly with time</span></button><div class="res"><div class="verdict"></div><div class="ans">Answer: (d) $k = k_0 + \alpha\, t$</div><div class="why">Ageing: $k = k_0 + \alpha\, t$, rougher linearly with time</div><a class="watch" href="https://youtu.be/_CP2oX8KIWI?t=2761" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<div id="final"></div>
+</main>
+<div id="score">Score: 0 / 0</div>
+<footer>No sign-in, no tracking, no ads. Every question is solved step by step in the SNV Academy video.</footer>
+<script>
+var total = 12, right = 0, done = 0;
+function renderMath() {
+  renderMathInElement(document.body, {delimiters: [{left: "$", right: "$", display: false}],
+                                       throwOnError: false});
+}
+function pick(btn) {
+  var q = btn.closest(".q"), ans = q.getAttribute("data-answer"), mine = btn.getAttribute("data-i");
+  var opts = q.querySelectorAll(".opt");
+  for (var k = 0; k < opts.length; k++) {
+    opts[k].disabled = true;
+    if (opts[k].getAttribute("data-i") === ans) opts[k].classList.add("right");
+  }
+  var ok = ans !== "" && mine === ans;
+  if (!ok) btn.classList.add("wrong");
+  var v = q.querySelector(".verdict");
+  v.textContent = ans === "" ? "None of the four options matches." : (ok ? "Right!" : "Not this one.");
+  v.className = "verdict " + (ok ? "ok" : "no");
+  q.querySelector(".res").classList.add("show");
+  if (ans !== "") { done += 1; if (ok) right += 1; }
+  document.getElementById("score").textContent = "Score: " + right + " / " + done;
+  if (done === total) {
+    var f = document.getElementById("final");
+    f.innerHTML = "<h2>You got " + right + " of " + total + " right</h2><p>Watch the solution of any question "
+      + "you missed, then try it again.</p>";
+    f.classList.add("show");
+  }
+}
+</script>
+</body>
+</html>

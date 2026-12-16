@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<meta name="snv-test" content="ese-flow-through-pipes-2 5687bc62ff032120">
+<title>Flow through Pipes, Part 3 | ESE PYQ test | SNV Academy</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMath()"></script>
+<style>
+:root { --navy: #15265e; --gold: #c8901a; --green: #1f8a4c; --red: #c0392b; --grey: #5b6275; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #1b1f2a;
+        background: #f4f6fa; }
+header { background: var(--navy); color: #fff; padding: 18px 16px 14px; }
+header h1 { margin: 0; font-size: 21px; line-height: 1.3; }
+header p { margin: 6px 0 0; color: #d7dcea; font-size: 14px; }
+.brand b { color: #fff; } .brand span { color: var(--gold); font-weight: 600; }
+main { max-width: 760px; margin: 0 auto; padding: 12px; }
+.q { background: #fff; border-radius: 12px; padding: 14px; margin: 12px 0; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.qhead { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; color: var(--grey); }
+.tag { background: #fdf3dc; color: #7a5410; border: 1px solid #ecd39b; border-radius: 999px; padding: 1px 10px;
+        font-weight: 600; white-space: nowrap; }
+.text { margin: 8px 0 10px; }
+.fig { display: block; max-width: 100%; height: auto; margin: 6px auto 10px; border-radius: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; width: 100%; text-align: left; font: inherit;
+        background: #f7f8fb; border: 2px solid #dfe3ec; border-radius: 10px; padding: 10px 12px; margin: 6px 0;
+        color: inherit; cursor: pointer; }
+.opt .lab { color: #4b6cb7; font-weight: 600; min-width: 2em; }
+.opt:disabled { cursor: default; }
+.opt.right { border-color: var(--green); background: #e8f6ee; }
+.opt.wrong { border-color: var(--red); background: #fbeaea; }
+.res { display: none; margin-top: 8px; padding: 10px 12px; border-radius: 10px; background: #f3f5fa; }
+.res.show { display: block; }
+.res .verdict { font-weight: 700; }
+.res .verdict.ok { color: var(--green); } .res .verdict.no { color: var(--red); }
+.res .why { color: #333; margin: 4px 0; }
+.watch { display: inline-flex; align-items: center; gap: 8px; margin-top: 4px; color: var(--navy);
+          font-weight: 700; text-decoration: none; }
+.watch i { display: inline-block; width: 26px; height: 18px; background: #e00; border-radius: 5px;
+            position: relative; }
+.watch i:after { content: ""; position: absolute; left: 10px; top: 5px; border-left: 8px solid #fff;
+                  border-top: 4px solid transparent; border-bottom: 4px solid transparent; }
+#score { position: sticky; bottom: 0; background: var(--navy); color: #fff; text-align: center; padding: 12px;
+          font-weight: 700; }
+#final { display: none; background: #fff; border-radius: 12px; padding: 16px; margin: 12px 0; text-align: center;
+          border: 2px solid var(--gold); }
+#final.show { display: block; }
+footer { text-align: center; color: var(--grey); font-size: 13px; padding: 16px 12px 70px; }
+</style>
+</head>
+<body>
+<header>
+<h1>Flow through Pipes, Part 3: test yourself</h1>
+<p>3 ESE previous year questions. Tap an option to see if you are right, the answer and its solution.</p>
+<p class="brand"><b>SNV</b> <span>Academy</span></p>
+</header>
+<main>
+<section class="q" id="q1" data-answer="3"><div class="qhead"><span>Question 1 of 3</span><span class="tag">ESE 1995</span></div><div class="text">Two reservoirs at different levels are connected by two parallel pipes of diameter '2d' and 'd'. The ratio of the flows in the two pipes (larger: smaller) is</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>$\sqrt{2}:1$</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>2 : 1</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>4 : 1</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>$4\sqrt{2}:1$</span></button><div class="res"><div class="verdict"></div><div class="ans">(d) $4\sqrt{2}:1$</div><div class="why">Remember $Q \propto D^{5/2}$: $\frac{Q_1}{Q_2} = 2^{5/2} = 2^2 \times \sqrt{2} = 4 \times 1.414 = 5.66$</div><a class="watch" href="https://youtu.be/m1JacnHS6h0?t=15" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q2" data-answer="0"><div class="qhead"><span>Question 2 of 3</span><span class="tag">ESE 2026</span></div><div class="text">Water is flowing with a velocity of 1.5 m/s in a pipe of length 2500 m and of diameter 500 mm. At the end of the pipe, a valve is provided. What is the rise in pressure, if the valve is closed in 25 seconds?<br>(Take the value of C as 1460 m/s)</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>15 N/cm²</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>150 N/cm²</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>7.5 N/cm²</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>75 N/cm²</span></button><div class="res"><div class="verdict"></div><div class="ans">(a) 15 N/cm²</div><div class="why">Slow closure ($T &gt; 2L/C$): $p = \rho L V / T$  ·  by hand about 20 s</div><a class="watch" href="https://youtu.be/m1JacnHS6h0?t=188" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<section class="q" id="q3" data-answer="2"><div class="qhead"><span>Question 3 of 3</span><span class="tag">ESE 2018</span></div><div class="text">Consider the following statements regarding anchorage of pipelines conveying water:<br>1. At bends, pipes tend to pull apart<br>2. At bends, forces exerted on the joints due to longitudinal shearing stresses are enormous and the joints may get loosened<br>3. To avoid problems by hydrodynamic effects, pipes are anchored using concrete blocks which absorb side thrusts at bends<br>4. Pipes are also anchored on steep slopes<br>Which of the above statements are correct?</div><button class="opt" data-i="0" onclick="pick(this)"><span class="lab">(a)</span><span>1, 2 and 3 only</span></button><button class="opt" data-i="1" onclick="pick(this)"><span class="lab">(b)</span><span>1, 2 and 4 only</span></button><button class="opt" data-i="2" onclick="pick(this)"><span class="lab">(c)</span><span>1, 3 and 4 only</span></button><button class="opt" data-i="3" onclick="pick(this)"><span class="lab">(d)</span><span>1, 2, 3 and 4</span></button><div class="res"><div class="verdict"></div><div class="ans">Answer: (c) 1, 3 and 4 only</div><div class="why">Bends and steep slopes need anchor blocks: the thrust is pressure plus momentum, not shear</div><a class="watch" href="https://youtu.be/m1JacnHS6h0?t=454" target="_blank" rel="noopener"><i></i>Watch the solution</a></div></section>
+<div id="final"></div>
+</main>
+<div id="score">Score: 0 / 0</div>
+<footer>No sign-in, no tracking, no ads. Every question is solved step by step in the SNV Academy video.</footer>
+<script>
+var total = 3, right = 0, done = 0;
+function renderMath() {
+  renderMathInElement(document.body, {delimiters: [{left: "$", right: "$", display: false}],
+                                       throwOnError: false});
+}
+function pick(btn) {
+  var q = btn.closest(".q"), ans = q.getAttribute("data-answer"), mine = btn.getAttribute("data-i");
+  var opts = q.querySelectorAll(".opt");
+  for (var k = 0; k < opts.length; k++) {
+    opts[k].disabled = true;
+    if (opts[k].getAttribute("data-i") === ans) opts[k].classList.add("right");
+  }
+  var ok = ans !== "" && mine === ans;
+  if (!ok) btn.classList.add("wrong");
+  var v = q.querySelector(".verdict");
+  v.textContent = ans === "" ? "None of the four options matches." : (ok ? "Right!" : "Not this one.");
+  v.className = "verdict " + (ok ? "ok" : "no");
+  q.querySelector(".res").classList.add("show");
+  if (ans !== "") { done += 1; if (ok) right += 1; }
+  document.getElementById("score").textContent = "Score: " + right + " / " + done;
+  if (done === total) {
+    var f = document.getElementById("final");
+    f.innerHTML = "<h2>You got " + right + " of " + total + " right</h2><p>Watch the solution of any question "
+      + "you missed, then try it again.</p>";
+    f.classList.add("show");
+  }
+}
+</script>
+</body>
+</html>
